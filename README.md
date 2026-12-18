@@ -4,6 +4,10 @@
 
 A small Kotlin/JVM store for replacing a group of files as one generation. It is useful for downloaded themes, sprite packs and other replaceable local assets. The storage design is adapted from PixelBuddy.
 
+![A valid install, a rejected replacement, and recovery of the previous generation after corruption.](docs/generation-recovery.gif)
+
+The preview follows a local run against a temporary store. It shows a rejected update, a successful replacement and recovery after the newest file is corrupted.
+
 ## Build and test
 
 Use JDK 17 or later and the included Gradle wrapper. On Windows use `gradlew.bat`.
